@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "use_sub_graph": "./use_sub_graph.py:graph"
+  },
+  "env": ".env"
+}
